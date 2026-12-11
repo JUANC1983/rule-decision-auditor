@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.png" alt="OPS-X Rule Decision Auditor" width="160"></p>
+<p align="center"><img src="assets/rda-hero.png" alt="Rule Decision Auditor: rules and context, decision record, verify" width="100%"></p>
 
 # Rule Decision Auditor by OPS-X™
 
